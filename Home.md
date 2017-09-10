@@ -5,5 +5,4 @@ I am pursuing my MS in Computer Science at Northeastern University. I did my und
 This repository was created for CS5610 Web Development Course. It will contain all the work I do for the course throughout the Fall 2017 semester.  
    
 ## LINKS
-***
 Root to the hosted environment on Heroku: _https://webdev-trivedi-vineet.herokuapp.com/_  
